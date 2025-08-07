@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مصطفى المبرمج - المهارات</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- شريط التنقل -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>مصطفى</h2>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">الرئيسية</a>
+                </li>
+                <li class="nav-item">
+                    <a href="skills.html" class="nav-link active">المهارات</a>
+                </li>
+                <li class="nav-item">
+                    <a href="projects.html" class="nav-link">المشاريع</a>
+                </li>
+                <li class="nav-item">
+                    <a href="contact.html" class="nav-link">التواصل</a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- المحتوى الرئيسي -->
+    <main class="main-content">
+        <section class="page-header">
+            <div class="container">
+                <h1 class="page-title">مهاراتي التقنية</h1>
+                <p class="page-subtitle">تعرف على الأدوات والتقنيات التي أجيدها</p>
+            </div>
+        </section>
+
+        <!-- قسم المهارات -->
+        <section class="skills-section">
+            <div class="container">
+                <!-- لغات البرمجة -->
+                <div class="skills-category">
+                    <h2 class="category-title">لغات البرمجة</h2>
+                    <div class="skills-grid">
+                        <div class="skill-card featured">
+                            <div class="skill-icon python">
+                                <svg width="50" height="50" viewBox="0 0 24 24" fill="none">
+                                    <path d="M12 2C8.5 2 8 3 8 6v2h8V6c0-3-.5-4-4-4z" fill="#306998"/>
+                                    <path d="M12 22c3.5 0 4-1 4-4v-2H8v2c0 3 .5 4 4 4z" fill="#FFD43B"/>
+                                </svg>
+                            </div>
+                            <h3>Python</h3>
+                            <p>لغتي الأساسية - خبرة متقدمة</p>
+                            <div class="skill-level">
+                                <div class="level-bar">
+                                    <div class="level-fill" style="width: 95%"></div>
+                                </div>
+                                <span class="level-text">95%</span>
+                            </div>
+                        </div>
+
+                        <div class="skill-card">
+                            <div class="skill-icon">
+                                <svg width="50" height="50" viewBox="0 0 24 24" fill="none">
+                                    <rect x="2" y="2" width="20" height="20" rx="2" fill="#f7df1e"/>
+                                    <text x="12" y="16" text-anchor="middle" fill="black" font-size="10" font-weight="bold">JS</text>
+                                </svg>
+                            </div>
+                            <h3>JavaScript</h3>
+                            <p>تطوير الواجهات التفاعلية</p>
+                            <div class="skill-level">
+                                <div class="level-bar">
+                                    <div class="level-fill" style="width: 80%"></div>
+                                </div>
+                                <span class="level-text">80%</span>
+                            </div>
+                        </div>
+
+                        <div class="skill-card">
+                            <div class="skill-icon">
+                                <svg width="50" height="50" viewBox="0 0 24 24" fill="none">
+                                    <rect x="2" y="2" width="20" height="20" rx="2" fill="#e34c26"/>
+                                    <text x="12" y="16" text-anchor="middle" fill="white" font-size="8" font-weight="bold">HTML</text>
+                                </svg>
+                            </div>
+                            <h3>HTML/CSS</h3>
+                            <p>بناء وتصميم المواقع</p>
+                            <div class="skill-level">
+                                <div class="level-bar">
+                                    <div class="level-fill" style="width: 90%"></div>
+                                </div>
+                                <span class="level-text">90%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- إطارات العمل -->
+                <div class="skills-category">
+                    <h2 class="category-title">إطارات العمل</h2>
+                    <div class="skills-grid">
+                        <div class="skill-card">
+                            <div class="skill-icon django">
+                                <svg width="50" height="50" viewBox="0 0 24 24" fill="none">
+                                    <rect x="2" y="2" width="20" height="20" rx="2" fill="#092e20"/>
+                                    <text x="12" y="16" text-anchor="middle" fill="white" font-size="7" font-weight="bold">Django</text>
+                                </svg>
+                            </div>
+                            <h3>Django</h3>
+                            <p>تطوير تطبيقات الويب</p>
+                            <div class="skill-level">
+                                <div class="level-bar">
+                                    <div class="level-fill" style="width: 85%"></div>
+                                </div>
+                                <span class="level-text">85%</span>
+                            </div>
+                        </div>
+
+                        <div class="skill-card">
+                            <div class="skill-icon">
+                                <svg width="50" height="50" viewBox="0 0 24 24" fill="none">
+                                    <rect x="2" y="2" width="20" height="20" rx="2" fill="#000000"/>
+                                    <text x="12" y="16" text-anchor="middle" fill="white" font-size="7" font-weight="bold">Flask</text>
+                                </svg>
+                            </div>
+                            <h3>Flask</h3>
+                            <p>تطبيقات خفيفة ومرنة</p>
+                            <div class="skill-level">
+                                <div class="level-bar">
+                                    <div class="level-fill" style="width: 75%"></div>
+                                </div>
+                                <span class="level-text">75%</span>
+                            </div>
+                        </div>
+
+                        <div class="skill-card">
+                            <div class="skill-icon">
+                                <svg width="50" height="50" viewBox="0 0 24 24" fill="none">
+                                    <rect x="2" y="2" width="20" height="20" rx="2" fill="#ff6b35"/>
+                                    <text x="12" y="16" text-anchor="middle" fill="white" font-size="7" font-weight="bold">FastAPI</text>
+                                </svg>
+                            </div>
+                            <h3>FastAPI</h3>
+                            <p>تطوير APIs سريعة</p>
+                            <div class="skill-level">
+                                <div class="level-bar">
+                                    <div class="level-fill" style="width: 70%"></div>
+                                </div>
+                                <span class="level-text">70%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- قواعد البيانات والأدوات -->
+                <div class="skills-category">
+                    <h2 class="category-title">قواعد البيانات والأدوات</h2>
+                    <div class="skills-grid">
+                        <div class="skill-card">
+                            <div class="skill-icon">
+                                <svg width="50" height="50" viewBox="0 0 24 24" fill="none">
+                                    <ellipse cx="12" cy="6" rx="8" ry="3" fill="#336791"/>
+                                    <ellipse cx="12" cy="12" rx="8" ry="3" fill="#336791"/>
+                                    <ellipse cx="12" cy="18" rx="8" ry="3" fill="#336791"/>
+                                </svg>
+                            </div>
+                            <h3>PostgreSQL</h3>
+                            <p>قاعدة بيانات متقدمة</p>
+                            <div class="skill-level">
+                                <div class="level-bar">
+                                    <div class="level-fill" style="width: 80%"></div>
+                                </div>
+                                <span class="level-text">80%</span>
+                            </div>
+                        </div>
+
+                        <div class="skill-card">
+                            <div class="skill-icon">
+                                <svg width="50" height="50" viewBox="0 0 24 24" fill="none">
+                                    <rect x="2" y="2" width="20" height="20" rx="2" fill="#f05032"/>
+                                    <text x="12" y="16" text-anchor="middle" fill="white" font-size="8" font-weight="bold">Git</text>
+                                </svg>
+                            </div>
+                            <h3>Git/GitHub</h3>
+                            <p>إدارة المشاريع والتعاون</p>
+                            <div class="skill-level">
+                                <div class="level-bar">
+                                    <div class="level-fill" style="width: 85%"></div>
+                                </div>
+                                <span class="level-text">85%</span>
+                            </div>
+                        </div>
+
+                        <div class="skill-card">
+                            <div class="skill-icon">
+                                <svg width="50" height="50" viewBox="0 0 24 24" fill="none">
+                                    <rect x="2" y="2" width="20" height="20" rx="2" fill="#000000"/>
+                                    <text x="12" y="16" text-anchor="middle" fill="white" font-size="7" font-weight="bold">Linux</text>
+                                </svg>
+                            </div>
+                            <h3>Linux</h3>
+                            <p>نظام التشغيل والخوادم</p>
+                            <div class="skill-level">
+                                <div class="level-bar">
+                                    <div class="level-fill" style="width: 75%"></div>
+                                </div>
+                                <span class="level-text">75%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- الفوتر -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 مصطفى المبرمج. جميع الحقوق محفوظة.</p>
+        </div>
+    </footer>
+
+    <script>
+        // تفعيل القائمة المحمولة
+        const hamburger = document.querySelector('.hamburger');
+        const navMenu = document.querySelector('.nav-menu');
+
+        hamburger.addEventListener('click', () => {
+            hamburger.classList.toggle('active');
+            navMenu.classList.toggle('active');
+        });
+
+        // إغلاق القائمة عند النقر على رابط
+        document.querySelectorAll('.nav-link').forEach(n => n.addEventListener('click', () => {
+            hamburger.classList.remove('active');
+            navMenu.classList.remove('active');
+        }));
+
+        // تحريك أشرطة المهارات عند التمرير
+        const observerOptions = {
+            threshold: 0.3,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const levelFills = entry.target.querySelectorAll('.level-fill');
+                    levelFills.forEach(fill => {
+                        fill.style.animationPlayState = 'running';
+                    });
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.skills-category').forEach(category => {
+            observer.observe(category);
+        });
+    </script>
+</body>
+</html>

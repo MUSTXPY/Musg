@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مصطفى المبرمج - المشاريع</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- شريط التنقل -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>مصطفى</h2>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">الرئيسية</a>
+                </li>
+                <li class="nav-item">
+                    <a href="skills.html" class="nav-link">المهارات</a>
+                </li>
+                <li class="nav-item">
+                    <a href="projects.html" class="nav-link active">المشاريع</a>
+                </li>
+                <li class="nav-item">
+                    <a href="contact.html" class="nav-link">التواصل</a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- المحتوى الرئيسي -->
+    <main class="main-content">
+        <section class="page-header">
+            <div class="container">
+                <h1 class="page-title">مشاريعي</h1>
+                <p class="page-subtitle">تعرف على المشاريع التي عملت عليها</p>
+            </div>
+        </section>
+
+        <!-- قسم المشاريع -->
+        <section class="projects-section">
+            <div class="container">
+                <div class="projects-grid">
+                    <!-- مشروع 1 -->
+                    <div class="project-card featured">
+                        <div class="project-image">
+                            <svg width="100%" height="200" viewBox="0 0 400 200" fill="none">
+                                <rect width="400" height="200" fill="url(#project1Gradient)"/>
+                                <circle cx="100" cy="60" r="30" fill="rgba(255,255,255,0.2)"/>
+                                <circle cx="300" cy="140" r="40" fill="rgba(255,255,255,0.1)"/>
+                                <rect x="150" y="80" width="100" height="40" rx="8" fill="rgba(255,255,255,0.3)"/>
+                                <defs>
+                                    <linearGradient id="project1Gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" style="stop-color:#667eea"/>
+                                        <stop offset="100%" style="stop-color:#764ba2"/>
+                                    </linearGradient>
+                                </defs>
+                            </svg>
+                            <div class="project-overlay">
+                                <div class="project-tech">
+                                    <span class="tech-tag">Django</span>
+                                    <span class="tech-tag">PostgreSQL</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">نظام إدارة المحتوى</h3>
+                            <p class="project-description">
+                                نظام شامل لإدارة المحتوى الرقمي مع لوحة تحكم متقدمة وواجهة مستخدم حديثة.
+                                يتضمن إدارة المستخدمين، النشر، والتحليلات.
+                            </p>
+                            <div class="project-features">
+                                <ul>
+                                    <li>واجهة إدارية متقدمة</li>
+                                    <li>نظام مصادقة آمن</li>
+                                    <li>تحليلات وتقارير</li>
+                                    <li>تصميم متجاوب</li>
+                                </ul>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="btn btn-outline">عرض المشروع</a>
+                                <a href="#" class="btn btn-ghost">الكود المصدري</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- مشروع 2 -->
+                    <div class="project-card">
+                        <div class="project-image">
+                            <svg width="100%" height="200" viewBox="0 0 400 200" fill="none">
+                                <rect width="400" height="200" fill="url(#project2Gradient)"/>
+                                <path d="M50 150 Q200 50 350 150" stroke="rgba(255,255,255,0.3)" stroke-width="3" fill="none"/>
+                                <circle cx="100" cy="120" r="5" fill="white"/>
+                                <circle cx="200" cy="80" r="5" fill="white"/>
+                                <circle cx="300" cy="130" r="5" fill="white"/>
+                                <defs>
+                                    <linearGradient id="project2Gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" style="stop-color:#f093fb"/>
+                                        <stop offset="100%" style="stop-color:#f5576c"/>
+                                    </linearGradient>
+                                </defs>
+                            </svg>
+                            <div class="project-overlay">
+                                <div class="project-tech">
+                                    <span class="tech-tag">Python</span>
+                                    <span class="tech-tag">APIs</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">تطبيق تحليل البيانات</h3>
+                            <p class="project-description">
+                                تطبيق متخصص في تحليل البيانات وإنتاج التقارير التفاعلية مع واجهات
+                                مرئية جذابة ومفهومة.
+                            </p>
+                            <div class="project-features">
+                                <ul>
+                                    <li>تحليل متقدم للبيانات</li>
+                                    <li>رسوم بيانية تفاعلية</li>
+                                    <li>تصدير التقارير</li>
+                                </ul>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="btn btn-outline">عرض المشروع</a>
+                                <a href="#" class="btn btn-ghost">الكود المصدري</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- مشروع 3 -->
+                    <div class="project-card">
+                        <div class="project-image">
+                            <svg width="100%" height="200" viewBox="0 0 400 200" fill="none">
+                                <rect width="400" height="200" fill="url(#project3Gradient)"/>
+                                <rect x="100" y="60" width="200" height="80" rx="10" fill="rgba(255,255,255,0.1)" stroke="rgba(255,255,255,0.3)" stroke-width="2"/>
+                                <rect x="120" y="80" width="30" height="20" rx="4" fill="rgba(255,255,255,0.4)"/>
+                                <rect x="160" y="80" width="50" height="20" rx="4" fill="rgba(255,255,255,0.3)"/>
+                                <rect x="220" y="80" width="60" height="20" rx="4" fill="rgba(255,255,255,0.2)"/>
+                                <defs>
+                                    <linearGradient id="project3Gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" style="stop-color:#4facfe"/>
+                                        <stop offset="100%" style="stop-color:#00f2fe"/>
+                                    </linearGradient>
+                                </defs>
+                            </svg>
+                            <div class="project-overlay">
+                                <div class="project-tech">
+                                    <span class="tech-tag">Flask</span>
+                                    <span class="tech-tag">JavaScript</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">منصة التعلم الإلكتروني</h3>
+                            <p class="project-description">
+                                منصة تعليمية تفاعلية تتيح للمدرسين إنشاء الدورات والطلاب متابعة
+                                تقدمهم الأكاديمي بسهولة.
+                            </p>
+                            <div class="project-features">
+                                <ul>
+                                    <li>إدارة الدورات والدروس</li>
+                                    <li>نظام اختبارات تفاعلي</li>
+                                    <li>تتبع التقدم الأكاديمي</li>
+                                </ul>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="btn btn-outline">عرض المشروع</a>
+                                <a href="#" class="btn btn-ghost">الكود المصدري</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- مشروع 4 -->
+                    <div class="project-card">
+                        <div class="project-image">
+                            <svg width="100%" height="200" viewBox="0 0 400 200" fill="none">
+                                <rect width="400" height="200" fill="url(#project4Gradient)"/>
+                                <circle cx="200" cy="100" r="60" stroke="rgba(255,255,255,0.3)" stroke-width="3" fill="none"/>
+                                <circle cx="200" cy="100" r="30" fill="rgba(255,255,255,0.2)"/>
+                                <path d="M200 70 L200 130 M170 100 L230 100" stroke="white" stroke-width="2"/>
+                                <defs>
+                                    <linearGradient id="project4Gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" style="stop-color:#fa709a"/>
+                                        <stop offset="100%" style="stop-color:#fee140"/>
+                                    </linearGradient>
+                                </defs>
+                            </svg>
+                            <div class="project-overlay">
+                                <div class="project-tech">
+                                    <span class="tech-tag">FastAPI</span>
+                                    <span class="tech-tag">React</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">تطبيق إدارة المهام</h3>
+                            <p class="project-description">
+                                تطبيق ذكي لإدارة المهام والمشاريع مع ميزات التعاون الجماعي
+                                وتتبع الإنتاجية.
+                            </p>
+                            <div class="project-features">
+                                <ul>
+                                    <li>إدارة المهام والمشاريع</li>
+                                    <li>التعاون الجماعي</li>
+                                    <li>تقارير الإنتاجية</li>
+                                </ul>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="btn btn-outline">عرض المشروع</a>
+                                <a href="#" class="btn btn-ghost">الكود المصدري</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- قسم التقنيات المستخدمة -->
+        <section class="tech-section">
+            <div class="container">
+                <h2 class="section-title">التقنيات المستخدمة في مشاريعي</h2>
+                <div class="tech-stack">
+                    <div class="tech-item">Python</div>
+                    <div class="tech-item">Django</div>
+                    <div class="tech-item">Flask</div>
+                    <div class="tech-item">FastAPI</div>
+                    <div class="tech-item">PostgreSQL</div>
+                    <div class="tech-item">JavaScript</div>
+                    <div class="tech-item">HTML/CSS</div>
+                    <div class="tech-item">Git</div>
+                    <div class="tech-item">Linux</div>
+                    <div class="tech-item">Docker</div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- الفوتر -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 مصطفى المبرمج. جميع الحقوق محفوظة.</p>
+        </div>
+    </footer>
+
+    <script>
+        // تفعيل القائمة المحمولة
+        const hamburger = document.querySelector('.hamburger');
+        const navMenu = document.querySelector('.nav-menu');
+
+        hamburger.addEventListener('click', () => {
+            hamburger.classList.toggle('active');
+            navMenu.classList.toggle('active');
+        });
+
+        // إغلاق القائمة عند النقر على رابط
+        document.querySelectorAll('.nav-link').forEach(n => n.addEventListener('click', () => {
+            hamburger.classList.remove('active');
+            navMenu.classList.remove('active');
+        }));
+
+        // تأثير التحريك عند التمرير للمشاريع
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.project-card').forEach(card => {
+            card.style.opacity = '0';
+            card.style.transform = 'translateY(30px)';
+            card.style.transition = 'all 0.6s ease';
+            observer.observe(card);
+        });
+    </script>
+</body>
+</html>

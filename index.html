@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مصطفى المبرمج - الصفحة الرئيسية</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- شريط التنقل -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>مصطفى</h2>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link active">الرئيسية</a>
+                </li>
+                <li class="nav-item">
+                    <a href="skills.html" class="nav-link">المهارات</a>
+                </li>
+                <li class="nav-item">
+                    <a href="projects.html" class="nav-link">المشاريع</a>
+                </li>
+                <li class="nav-item">
+                    <a href="contact.html" class="nav-link">التواصل</a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- القسم الرئيسي -->
+    <main class="main-content">
+        <section class="hero">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">أهلاً وسهلاً، أنا <span class="highlight">مصطفى</span></h1>
+                    <p class="hero-subtitle">مبرمج بايثون ومطور تطبيقات</p>
+                    <p class="hero-description">
+                        مرحباً بك في موقعي الشخصي! أنا مصطفى، مبرمج شغوف بلغة البايثون وتطوير التطبيقات.
+                        أحب إنشاء حلول تقنية مبتكرة وتعلم التقنيات الجديدة باستمرار.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="projects.html" class="btn btn-primary">شاهد أعمالي</a>
+                        <a href="contact.html" class="btn btn-secondary">تواصل معي</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="profile-card">
+                        <div class="profile-icon">
+                            <svg width="120" height="120" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="60" cy="60" r="60" fill="url(#gradient1)"/>
+                                <circle cx="60" cy="45" r="20" fill="white"/>
+                                <path d="M30 95c0-16.569 13.431-30 30-30s30 13.431 30 30" fill="white"/>
+                                <defs>
+                                    <linearGradient id="gradient1" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" style="stop-color:#667eea"/>
+                                        <stop offset="100%" style="stop-color:#764ba2"/>
+                                    </linearGradient>
+                                </defs>
+                            </svg>
+                        </div>
+                        <div class="code-animation">
+                            <div class="code-line"></div>
+                            <div class="code-line"></div>
+                            <div class="code-line"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- قسم نبذة سريعة -->
+        <section class="about-preview">
+            <div class="container">
+                <h2 class="section-title">نبذة سريعة</h2>
+                <div class="about-grid">
+                    <div class="about-card">
+                        <div class="card-icon">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="16,18 22,12 16,6"></polyline>
+                                <polyline points="8,6 2,12 8,18"></polyline>
+                            </svg>
+                        </div>
+                        <h3>برمجة بايثون</h3>
+                        <p>خبرة واسعة في تطوير التطبيقات باستخدام بايثون وإطارات العمل المختلفة</p>
+                    </div>
+                    <div class="about-card">
+                        <div class="card-icon">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                                <line x1="8" y1="21" x2="16" y2="21"></line>
+                                <line x1="12" y1="17" x2="12" y2="21"></line>
+                            </svg>
+                        </div>
+                        <h3>تطوير ويب</h3>
+                        <p>إنشاء مواقع ويب تفاعلية وحديثة باستخدام أحدث التقنيات</p>
+                    </div>
+                    <div class="about-card">
+                        <div class="card-icon">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 2L2 7v10c0 5.55 3.84 9.74 9 11 5.16-1.26 9-5.45 9-11V7l-10-5z"></path>
+                            </svg>
+                        </div>
+                        <h3>حلول مخصصة</h3>
+                        <p>تطوير حلول برمجية مخصصة تلبي احتياجات العملاء المختلفة</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- الفوتر -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 مصطفى المبرمج. جميع الحقوق محفوظة.</p>
+        </div>
+    </footer>
+
+    <script>
+        // تفعيل القائمة المحمولة
+        const hamburger = document.querySelector('.hamburger');
+        const navMenu = document.querySelector('.nav-menu');
+
+        hamburger.addEventListener('click', () => {
+            hamburger.classList.toggle('active');
+            navMenu.classList.toggle('active');
+        });
+
+        // إغلاق القائمة عند النقر على رابط
+        document.querySelectorAll('.nav-link').forEach(n => n.addEventListener('click', () => {
+            hamburger.classList.remove('active');
+            navMenu.classList.remove('active');
+        }));
+    </script>
+</body>
+</html>
